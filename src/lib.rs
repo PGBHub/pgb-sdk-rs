@@ -2681,6 +2681,7 @@ impl RealtimeClient {
 pub struct SendMailOptions {
     pub to: String,
     pub subject: String,
+    /// Plain-text body; may be empty when `html` is set (the platform needs text or html).
     pub text: String,
     pub html: Option<String>,
     /// Sender; `None` uses the project's default.
