@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+- Mail: `text` may be empty when `html` is set (the platform needs text or html). `MailSendResult.status` is `"sent"` or `"queued"`; a secret key from another project gets 403.
+
 ## 0.2.0 (unreleased)
 
 **New**
